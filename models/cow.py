@@ -1,4 +1,4 @@
-import constants
+import config.constants as constants
 
 
 class Cow:

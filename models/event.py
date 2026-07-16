@@ -1,6 +1,6 @@
 import uuid
 from datetime import datetime
-from constants import EVENT_TYPES
+from config.constants import EVENT_TYPES
 
 EXPECTED_DETAILS = {
     "weight_update":    ["weight_kg"],

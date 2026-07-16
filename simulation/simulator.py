@@ -1,7 +1,7 @@
 import random
 from datetime import datetime, timedelta,date
 
-from event import Event
+from models.event import Event
 
 
 DEFAULT_PROBABILITIES = {

@@ -1,9 +1,9 @@
 from datetime import datetime, timedelta
 
-from cow import Cow
-from cowpassport import CowPassport
-from simulator import simulate_days
-from decisions import generate_daily_checklist
+from models.cow import Cow
+from models.passport import CowPassport
+from simulation.simulator import simulate_days
+from decisions.engine import generate_daily_checklist
 
 
 def main():

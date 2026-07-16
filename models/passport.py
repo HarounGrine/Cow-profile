@@ -1,6 +1,6 @@
 
-from cow import Cow
-from event import Event
+from models.cow import Cow
+from models.event import Event
 
 
 class CowPassport:

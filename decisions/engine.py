@@ -1,4 +1,4 @@
-from cowpassport import CowPassport
+from models.passport import CowPassport
 
 from datetime import datetime, date
 
