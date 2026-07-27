@@ -1,3 +1,20 @@
+import sys
+from pathlib import Path
+import os
+
+ROOT = Path(__file__).resolve().parent.parent
+
+print("CURRENT DIRECTORY:", os.getcwd())
+print("APP LOCATION:", Path(__file__).resolve())
+print("ROOT:", ROOT)
+print("ROOT CONTENTS:", os.listdir(ROOT))
+
+sys.path.insert(0, str(ROOT))
+
+print("PYTHON PATH:")
+for p in sys.path:
+    print(p)
+
 import streamlit as st
 from datetime import datetime
 import pandas as pd
