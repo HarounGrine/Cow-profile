@@ -1,0 +1,5 @@
+streamlit
+pandas
+numpy
+sqlalchemy>=2.0
+faker
