@@ -1,9 +1,10 @@
 import config.constants as constants
 
 
+
 class Cow:
     
-    def __init__(self, cow_id, breed, sex, date_of_birth,
+    def __init__(self, cow_id,iso_tag, breed, sex, date_of_birth,
                  color, horn_status, purchase_price, purchase_date ):
         
 
@@ -21,25 +22,18 @@ class Cow:
         
         #identity
         self.id = cow_id
-        self.cow_id = cow_id
+        self.iso_tag = iso_tag  
         self.breed = breed 
         self.breed_data = constants.BREED_DATA[breed]         
         self.sex = sex
+        
         self.date_of_birth = date_of_birth
         self.color = color
         self.horn_status = horn_status
         self.purchase_price = purchase_price
         self.purchase_date = purchase_date
-        self.iso_tag = self.generate_iso_tag(cow_id)
+           
 
-
-    def generate_iso_tag(self, cow_id):
-
-        self.country_code = constants.COUNTRY_CODES["Germany"] 
-        self.farm_code="0001"
-
-        return f"{self.country_code}{self.farm_code}{cow_id:06d}"
-    
 
     @property
     def age_in_months(self):

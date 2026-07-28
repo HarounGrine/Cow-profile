@@ -20,7 +20,7 @@ EVENT_TYPES = [
 ]
 
 STATUSES = ["active", "inactive", "sold", "deceased"]
-COLORS = ["black", "white", "brown", "red", "spotted", "gray"]
+COLORS = ["black", "white", "brown", "red", "spotted", "gray","black-white"]
 HORN_STATUSES = ["horned", "polled"]
 SEXES = ["male", "female"]
 
